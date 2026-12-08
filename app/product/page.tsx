@@ -12,12 +12,12 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 py-12">
 
         <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold text-pink-700">
+          <h2 className="text-3xl font-bold text-black">
             Our Lovely Products ♡
           </h2>
 
-          <p className="text-pink-400 mt-2">
-            Find your favorite products at Pinky Store!
+          <p className="text-black mt-2">
+            Find your favorite products at Alyne Store!
           </p>
         </div>
 
