@@ -1,27 +1,52 @@
 
 import Link from 'next/link';
-import React from 'react';
 
 export default function Navbar() {
   return (
-    <nav className="bg-gradient-to-r from-pink-400 to-rose-400 text-white px-8 py-5 flex justify-between items-center shadow-md">
-      <h1 className="text-2xl font-bold tracking-wide">
-          Alyne Store
-      </h1>
+    <nav className="bg-[#F7F2EA] text-[#493629] px-6 md:px-16 py-6 flex justify-between items-center border-b border-[#E8DCCB]">
+      <Link
+        href="/"
+        className="text-2xl tracking-[0.25em] font-serif font-bold"
+      >
+        ALYNE
+      </Link>
 
-      <div className="flex gap-8 font-medium">
-        <Link href="/" className="hover:text-pink-100 transition">
+      <div className="flex gap-5 md:gap-10 text-xs md:text-sm tracking-wide">
+        <Link
+          href="/"
+          className="hover:text-[#98765B] transition"
+        >
           Home
         </Link>
 
-        <Link href="/product" className="hover:text-pink-100 transition">
-          Produk
+        <Link
+          href="/product"
+          className="hover:text-[#98765B] transition"
+        >
+          Shop
         </Link>
 
-        <Link href="/check-out" className="hover:text-pink-100 transition">
-          Checkout
-        </Link>
+        <a
+          href="/#categories"
+          className="hover:text-[#98765B] transition"
+        >
+          Categories
+        </a>
+
+        <a
+          href="/#about"
+          className="hover:text-[#98765B] transition"
+        >
+          About
+        </a>
       </div>
+
+      <Link
+        href="/check-out"
+        className="hidden md:block border border-[#98765B] px-5 py-2 text-xs tracking-widest hover:bg-[#493629] hover:text-white transition"
+      >
+        CHECKOUT
+      </Link>
     </nav>
   );
 }

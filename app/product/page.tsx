@@ -1,39 +1,28 @@
 
-import React from 'react';
-import ProductCard from '../components/ProductCard';
 import Navbar from '../components/Navbar';
-import { products } from '../data/products';
+import ProductManager from '../components/ProductManager';
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-pink-50">
+    <main className="min-h-screen bg-[#F7F2EA] text-[#493629]">
       <Navbar />
 
       <section className="max-w-6xl mx-auto px-6 py-12">
+        <div className="text-center mb-12">
+          <p className="text-xs tracking-[0.3em] text-[#98765B] uppercase">
+            Curated Just For You
+          </p>
 
-        <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold text-black">
-            Our Lovely Products ♡
-          </h2>
+          <h1 className="font-serif text-4xl md:text-5xl text-[#493629] mt-3">
+            The Alyne Collection
+          </h1>
 
-          <p className="text-black mt-2">
-            Find your favorite products at Alyne Store!
+          <p className="text-sm text-[#806D5C] mt-3">
+            Thoughtfully picked for your everyday moments.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {products.map((p) => (
-            <ProductCard
-              key={p.id}
-              name={p.name}
-              price={p.price}
-              stock={p.stock}
-              description={p?.description || 'Deskripsi tidak tersedia'}
-              category={p.category}
-            />
-          ))}
-        </div>
-
+        <ProductManager />
       </section>
     </main>
   );
